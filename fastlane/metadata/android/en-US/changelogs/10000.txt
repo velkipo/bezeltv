@@ -1,0 +1,5 @@
+Initial 1.0.0 release of BezelTV:
+- Pure-Dark OLED Home (3-5 column Grid or Carousel) with D-pad reordering and clean initial focus.
+- App Vault (4-7 columns / Auto) with configurable filters and custom labels.
+- Local CustomArt: unified 16:9 icons (WebP/PNG), wallpapers with debanding and dimming, and .zip packs.
+- Physical TV Inputs (HDMI, Tuner, AV), OLED burn-in-safe screensaver, Developer Mode (.txt), and hot en/es-ES switching.

@@ -1,0 +1,16 @@
+BezelTV is a lightweight, minimalist Pure-Dark OLED launcher built from scratch for Android TV, Google TV, and Android-based Fire OS (not compatible with Amazon Vega OS).
+
+Privacy & Zero Permissions:
+- Does NOT request android.permission.INTERNET — works 100% offline.
+- Strictly ZERO permissions in AndroidManifest.xml, zero telemetry, and zero proprietary SDKs.
+- Reads installed apps, icons, and native TV banners directly from your device.
+
+Key Features:
+- Clean 16:9 Home Grid or Carousel (3-5 columns or Auto) with smooth D-pad focus scaling, clean initial focus, and direct remote reordering of apps and TV inputs.
+- Minimalist icon-only top bar with live clock (System / 12h / 24h), optional RAM/Storage pill, and shortcuts for Apps, TV Inputs, Bluetooth, Network, and Settings.
+- All-Apps Vault (4-7 columns / Auto 4-6) with alphabetical custom sorting and configurable filters (All, On Home, Not on Home, Hidden).
+- Local CustomArt: rename or hide apps and inputs, import unified 16:9 icons (960x540 lossless WebP/PNG, with 1:1 icons centered on a transparent canvas), wallpapers with debanding and configurable dimming, or local .zip art packs.
+- Physical TV Inputs (HDMI, Tuner, AV) via TvInputManager with native passthrough playback and custom 16:9 icons.
+- Built-in OLED #000000 moving-clock screensaver, hot in-app language switching (English & Spanish, Weblate-ready), and opt-in Developer Mode (.txt) with Privacy Mode.
+
+Free Software licensed under GNU GPLv3.

@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Top bar accessibility description and label for the All Apps vault button -->
+    <string name="action_apps">Apps</string>
+
+    <!-- Top bar accessibility description for the TV Inputs button -->
+    <string name="action_inputs">Inputs</string>
+
+    <!-- Top bar accessibility description for the Bluetooth settings button -->
+    <string name="action_bluetooth">Bluetooth</string>
+
+    <!-- Top bar accessibility description for the Network / Wi-Fi settings button -->
+    <string name="action_network">Network</string>
+
+    <!-- Top bar accessibility description for BezelTV Launcher Settings -->
+    <string name="action_settings">Settings</string>
+
+    <!-- Generic confirmation / dismiss labels -->
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm_yes">Yes</string>
+    <string name="action_confirm_no">No</string>
+
+    <!-- Home grid empty state shown when no apps are pinned yet -->
+    <string name="home_empty_title">No apps on Home yet</string>
+    <string name="home_empty_hint">Open Apps to add applications to your Home grid.</string>
+
+    <!-- Subtle banner shown while moving a tile with the TV remote arrows -->
+    <string name="home_reorder_hint">Use Left / Right arrows to move • Press OK or Back to save</string>
+    <string name="home_reorder_pick_hint">Select an item and press OK to move • Back to exit</string>
+    <string name="home_reorder_moving_hint">Use arrows to move • OK to drop • Back to exit</string>
+
+    <!-- Tile and App Library contextual menu actions -->
+    <string name="menu_open">Open</string>
+    <string name="menu_move">Move</string>
+    <string name="menu_customize">Customize</string>
+    <string name="menu_add_to_home">Add to Home</string>
+    <string name="menu_remove_from_home">Remove from Home</string>
+    <string name="menu_app_info">App info</string>
+
+    <!-- App Library overlay header and helper hints -->
+    <string name="library_title">Apps</string>
+    <string name="library_empty">No launchable applications found</string>
+    <string name="library_filter_all">All</string>
+    <string name="library_filter_unpinned">Not on Home</string>
+    <string name="library_filter_hidden">Hidden</string>
+    <string name="library_filter_empty">No pinned apps on Home</string>
+    <string name="library_filter_unpinned_empty">All applications are on Home</string>
+    <string name="library_filter_hidden_empty">No hidden applications</string>
+    <string name="library_on_home_badge">On Home</string>
+    <string name="library_hint">OK: Open • Hold OK: Options</string>
+
+    <!-- Plural string used in the Apps vault header; %1$d is the number of visible apps -->
+    <plurals name="installed_apps_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <!-- Settings overlay title and sections -->
+    <string name="settings_title">BezelTV Settings</string>
+    <string name="settings_tab_home">Home</string>
+    <string name="settings_tab_appearance">Appearance</string>
+    <string name="settings_tab_apps">Apps &amp; Inputs</string>
+    <string name="settings_tab_system">System</string>
+    <string name="settings_preview_label">Live preview</string>
+    <string name="settings_reorder_label">Reorder Home</string>
+    <string name="settings_reorder_hint">Move Home tiles freely with directional arrows</string>
+    <string name="settings_columns_label">Apps per row</string>
+    <string name="settings_columns_hint">Grid columns shown on Home</string>
+    <string name="settings_home_layout_label">Home layout</string>
+    <string name="settings_home_layout_grid">Grid</string>
+    <string name="settings_home_layout_single_row">Carousel</string>
+    <string name="settings_single_row_count_label">Visible apps in carousel</string>
+    <string name="settings_single_row_count_hint">Number of cards visible at once in the carousel</string>
+    <string name="settings_library_columns_label">Vault apps per row</string>
+    <string name="settings_library_columns_hint">Grid columns in the Apps vault (Auto picks 4–6 to fill rows)</string>
+    <string name="settings_library_columns_auto">Auto</string>
+    <string name="settings_top_bar_buttons_label">Top bar buttons</string>
+    <string name="settings_top_bar_apps_label">Show Apps button</string>
+    <string name="settings_clock_format_label">Clock format</string>
+    <string name="settings_clock_system">System</string>
+    <string name="settings_clock_12">12-hour</string>
+    <string name="settings_clock_24">24-hour</string>
+    <string name="settings_initial_focus_label">Focus first app on start</string>
+    <string name="settings_initial_focus_hint">Highlight the first tile automatically when opening Home</string>
+    <string name="settings_top_bar_network_label">Show Network button</string>
+    <string name="settings_top_bar_bluetooth_label">Show Bluetooth button</string>
+    <string name="settings_top_bar_inputs_label">Show Inputs button</string>
+    <string name="settings_top_bar_stats_label">Show RAM and storage status</string>
+    <string name="settings_top_bar_stats_hint">Updates only while on Home</string>
+    <string name="stats_ram_label">RAM</string>
+    <string name="stats_disk_label">DISK</string>
+    <string name="settings_inputs_on_home_hint">Display visible TV inputs alongside apps on Home</string>
+    <string name="settings_inputs_on_home_none">None on Home</string>
+    <!-- Summary of TV inputs visible on Home; %1$d is the count enabled -->
+    <plurals name="settings_inputs_on_home_count">
+        <item quantity="one">%1$d input on Home</item>
+        <item quantity="other">%1$d inputs on Home</item>
+    </plurals>
+    <string name="settings_inputs_on_home_dialog_hint">Choose which TV inputs appear on Home</string>
+    <string name="settings_inputs_on_home_clear_all">Remove all from Home</string>
+    <string name="settings_inputs_customize_label">Customize TV inputs</string>
+    <string name="settings_inputs_customize_hint">Rename, icon, or hide</string>
+    <string name="settings_vault_filters_label">Vault filters</string>
+    <string name="settings_vault_filters_off">Off</string>
+    <string name="settings_vault_filters_toggle">Show filter bar in Apps vault</string>
+    <string name="settings_vault_filters_toggle_hint">Keep disabled for a cleaner Apps screen</string>
+    <string name="settings_vault_filters_dialog_hint">Choose whether to show the filter bar and which tabs appear</string>
+    <plurals name="settings_vault_filters_active_count">
+        <item quantity="one">%1$d filter active</item>
+        <item quantity="other">%1$d filters active</item>
+    </plurals>
+    <string name="settings_screensaver_label">OLED screensaver</string>
+    <string name="settings_screensaver_hint">Dim moving clock on pure black after inactivity to prevent burn-in</string>
+    <string name="settings_screensaver_timeout_label">Wait time</string>
+    <string name="settings_screensaver_minutes">%1$d min</string>
+    <string name="settings_screensaver_custom">Custom</string>
+    <string name="settings_screensaver_custom_value">Custom (%1$d min)</string>
+    <string name="settings_screensaver_custom_title">Custom wait time</string>
+    <string name="settings_screensaver_custom_hint">Choose between 1 and 120 minutes</string>
+    <plurals name="settings_screensaver_minutes_full">
+        <item quantity="one">%1$d minute</item>
+        <item quantity="other">%1$d minutes</item>
+    </plurals>
+    <string name="quick_menu_settings_title">Settings</string>
+    <string name="quick_menu_bezel_settings">BezelTV Settings</string>
+    <string name="quick_menu_helper_settings">BezelTV Helper Settings</string>
+    <string name="quick_menu_system_settings">System Settings</string>
+    <string name="settings_default_launcher_label">Set BezelTV as default launcher</string>
+    <string name="settings_default_launcher_hint">Open system Home app settings</string>
+    <string name="settings_reset_label">Reset settings</string>
+    <string name="settings_reset_hint">Delete customizations and restore factory defaults</string>
+    <string name="settings_reset_confirm">Reset all BezelTV settings and customizations to factory defaults?</string>
+    <string name="settings_reset_done">BezelTV settings restored</string>
+    <string name="settings_state_on">On</string>
+    <string name="settings_state_off">Off</string>
+    <!-- Summary shown in Settings for app customizations; %1$d customized, %2$d hidden -->
+    <string name="settings_apps_summary">%1$d customized • %2$d hidden</string>
+
+    <!-- Error feedback shown as Toast when an app or system screen cannot be opened; %1$s is the target label -->
+    <string name="error_cannot_open">Unable to open %1$s</string>
+    <string name="error_inputs_unavailable">TV inputs selector is not available on this device</string>
+    <string name="error_inputs_fireos_hdmi">Fire OS restricts direct HDMI switching. Use the Input button on your remote</string>
+
+    <!-- App customization dialog & CustomArt labels -->
+    <string name="settings_apps_customize_label">Customize applications</string>
+    <string name="settings_apps_customize_hint">Rename, icon, or hide</string>
+    <string name="app_customize_title">Customize %1$s</string>
+    <string name="app_custom_name_label">Custom name</string>
+    <string name="app_custom_name_default">System default</string>
+    <string name="app_custom_name_hint">Enter a custom name</string>
+    <string name="app_custom_banner_label">Icon</string>
+    <string name="app_custom_art_set">Custom image</string>
+    <!-- %1$s is the source installed application name -->
+    <string name="app_custom_art_from_app">From %1$s</string>
+    <string name="app_custom_art_default">Default</string>
+    <string name="app_pick_image">Import icon</string>
+    <string name="app_pick_from_app">Another app</string>
+    <string name="app_pick_from_library">Gallery</string>
+    <string name="app_pick_banner_from_app_title">Choose icon from another app</string>
+    <string name="app_pick_banner_from_library_title">Choose icon from gallery</string>
+    <string name="library_art_section_builtin">Built-in icons</string>
+    <string name="library_art_builtin_empty">Built-in icons will appear here</string>
+    <string name="library_art_section_saved">Custom icons</string>
+    <string name="library_art_empty">No imported icons yet</string>
+    <string name="app_clear_art">Remove custom image</string>
+    <string name="app_hide_action">Hide from Home &amp; Apps</string>
+    <string name="app_hide_short">Hide application</string>
+    <string name="app_show_action">Unhide application</string>
+    <string name="app_show_short">Unhide application</string>
+    <string name="app_hidden_badge">Hidden</string>
+    <string name="app_reset_one">Reset application</string>
+    <string name="app_reset_done">Application reset</string>
+    <string name="action_save">Save</string>
+
+    <!-- Wallpaper & local ZIP art pack import -->
+    <string name="settings_wallpaper_label">Wallpaper</string>
+    <string name="settings_wallpaper_none">BezelTV Solid Black</string>
+    <string name="settings_wallpaper_pick">Choose local image…</string>
+    <string name="settings_wallpaper_clear">Reset to solid dark</string>
+    <string name="settings_wallpaper_dimming_label">Wallpaper dimming</string>
+    <!-- Percentage label for wallpaper dimming chip; %1$d = 0, 25, 50, or 75 -->
+    <string name="settings_wallpaper_dimming_percent">%1$d%%</string>
+    <string name="settings_wallpaper_section_default">Default</string>
+    <string name="settings_wallpaper_section_builtin">Built-in wallpapers</string>
+    <string name="settings_wallpaper_builtin_empty">Built-in wallpapers will appear here</string>
+    <string name="settings_wallpaper_section_local">Local images</string>
+    <string name="settings_import_zip_label">Import .zip art pack</string>
+    <string name="settings_import_zip_hint">Import custom icons and wallpapers from local storage</string>
+    <string name="custom_art_pick_unavailable">No file picker on this TV. Copy files to %1$s</string>
+    <string name="custom_art_import_error">Could not import the selected file</string>
+    <string name="custom_art_zip_empty">No valid icons or wallpapers found in the archive</string>
+    <!-- Summary after importing a .zip art pack; %1$d = icons, %2$d = wallpapers -->
+    <string name="custom_art_zip_imported">Imported %1$d icons and %2$d wallpapers</string>
+    <!-- Note appended to zip import summary when square 1:1 icons were adapted; %1$d = count -->
+    <string name="custom_art_zip_adapted_square">%1$d square 1:1 icons were centered on a 16:9 canvas</string>
+    <string name="art_import_progress_title">Processing images</string>
+    <!-- Progress counter during import; %1$d = current, %2$d = total, %3$d = percent -->
+    <string name="art_import_progress_count">%1$d / %2$d (%3$d%%)</string>
+    <string name="art_square_warning_title">Square icon detected (1:1)</string>
+    <!-- Warning shown before adapting a 1:1 icon; %1$d = width, %2$d = height -->
+    <string name="art_square_warning_body">The selected image is %1$d×%2$d (square 1:1) instead of widescreen 16:9. You can go back to pick a 16:9 icon or center it cleanly on a transparent 16:9 card.</string>
+    <string name="art_square_warning_pick_other">Choose another</string>
+    <string name="art_square_warning_center">Center in 16:9</string>
+    <string name="art_flat_zip_title">Images without folders in .zip</string>
+    <!-- Prompt when a flat .zip contains root images with no icons/ or wallpapers/ folders; %1$d = image count -->
+    <string name="art_flat_zip_body">Found %1$d images in the root of this .zip without icons/ or wallpapers/ folders. How should BezelTV import them?</string>
+    <string name="art_flat_zip_as_icons">As icons (16:9)</string>
+    <string name="art_flat_zip_as_wallpapers">As wallpapers</string>
+    <string name="art_zip_summary_title">Import summary</string>
+    <string name="art_zip_skipped_header">Skipped files:</string>
+    <string name="art_zip_invalid">The selected file is not a valid .zip archive</string>
+    <!-- %1$d = max entries -->
+    <string name="art_zip_too_many_entries">The .zip exceeds the maximum of %1$d entries</string>
+    <!-- %1$d = max MB -->
+    <string name="art_zip_too_large">The .zip exceeds the maximum uncompressed size of %1$d MB</string>
+    <!-- %1$s = needed MB, %2$s = available MB -->
+    <string name="art_zip_insufficient_space">Not enough free storage on this TV (needs ~%1$s, available %2$s)</string>
+    <!-- %1$d = max MB -->
+    <string name="art_reject_file_too_large">Exceeds the maximum file size of %1$d MB</string>
+    <string name="art_reject_invalid_image">Corrupt file or unsupported image format</string>
+    <!-- %1$d = width, %2$d = height -->
+    <string name="art_reject_wallpaper_too_small">Resolution too low (%1$d×%2$d). Minimum required is 1280×720 px</string>
+    <!-- %1$d = width, %2$d = height -->
+    <string name="art_reject_wallpaper_bad_aspect">Unsupported proportions (%1$d×%2$d). Wallpapers must be horizontal landscape (16:9 recommended)</string>
+    <!-- %1$d = width, %2$d = height -->
+    <string name="art_reject_icon_too_small">Resolution too low (%1$d×%2$d). Minimum is 320×180 (16:9) or 192×192 (1:1)</string>
+    <!-- %1$d = width, %2$d = height -->
+    <string name="art_reject_icon_bad_aspect">Unsupported proportions (%1$d×%2$d). Icons must be widescreen 16:9 or square 1:1</string>
+
+    <!-- In-app language selector (Weblate-ready) -->
+    <string name="settings_language_label">Language</string>
+    <string name="settings_language_system">System default</string>
+
+    <!-- Standard TV Inputs (TvInputManager) & customization -->
+    <string name="settings_inputs_on_home_label">Show TV inputs on Home</string>
+    <string name="inputs_title">TV Inputs</string>
+    <string name="inputs_tuner_default_label">Antenna / TV</string>
+    <string name="input_hw_tuner_analog">Analog TV</string>
+    <string name="input_hw_tuner_digital">Digital TV (DTV)</string>
+    <string name="input_hw_tuner_cable">Cable TV</string>
+    <string name="input_hw_tuner_satellite">Satellite TV</string>
+    <string name="input_hw_composite">AV / Composite</string>
+    <string name="input_hw_component">Component</string>
+    <string name="input_hw_scart">SCART</string>
+    <string name="input_hw_audio_aux">Audio / AUX</string>
+    <string name="input_hw_other">Other input</string>
+    <string name="inputs_empty">No TV inputs detected on this device</string>
+    <string name="inputs_hint">OK: Open • Hold OK: Customize</string>
+    <string name="inputs_system_switcher">System input switcher</string>
+    <string name="input_state_connected">Connected</string>
+    <string name="input_state_standby">Standby</string>
+    <string name="input_state_available">Available</string>
+    <string name="input_customize_title">Customize %1$s</string>
+    <string name="input_preset_label">Icon preset</string>
+    <string name="input_preset_default">Auto</string>
+    <string name="input_preset_tv">TV</string>
+    <string name="input_preset_console">Console</string>
+    <string name="input_preset_streaming">Streaming</string>
+    <string name="input_preset_pc">PC</string>
+    <string name="input_preset_audio">Audio</string>
+    <string name="input_preset_decoder">Decoder</string>
+    <string name="input_hide_action">Hide input</string>
+    <string name="input_reset_one">Reset input</string>
+
+    <!-- Companion BezelTV Helper (visible only when installed and SHA-256 verified) -->
+    <string name="settings_section_helper">Open Helper</string>
+    <string name="settings_helper_label">BezelTV Helper</string>
+    <string name="settings_helper_hint_active">Accessibility active • %1$s</string>
+    <string name="settings_helper_hint_inactive">Installed • Enable accessibility inside Helper</string>
+    <string name="settings_helper_hint_active_update">Accessibility active • %1$s (%2$s available)</string>
+    <string name="settings_helper_hint_inactive_update">Installed • %1$s (%2$s available)</string>
+    <string name="settings_helper_hint_incompatible">Outdated companion • %1$s installed (%2$s+ recommended)</string>
+    <string name="settings_helper_badge_update">Update available</string>
+    <string name="settings_helper_badge_incompatible">Update required</string>
+    <string name="settings_helper_hint_not_installed">Not installed • Companion service inactive</string>
+    <string name="settings_helper_badge_inactive">Inactive</string>
+    <string name="helper_overlay_title">BezelTV Helper</string>
+
+    <!-- Official website QR drawer -->
+    <string name="settings_website_label">Official website</string>
+    <string name="settings_website_hint">bezeltv.app • Scan QR code</string>
+    <string name="settings_website_qr_hint">Scan with your phone to visit the official BezelTV site</string>
+    <string name="settings_website_open_browser">Open in TV browser</string>
+    <string name="website_url" translatable="false">https://bezeltv.app/</string>
+
+    <!-- Developer diagnostic log mode (.txt) -->
+    <string name="settings_developer_title">Developer mode (.txt)</string>
+    <string name="settings_developer_desc">Records local diagnostic logs to a .txt file while on. Leaving it off records nothing; turning it off deletes all logs.</string>
+    <string name="settings_developer_privacy_title">Privacy mode (anonymize .txt)</string>
+    <string name="settings_developer_privacy_desc">When on, replaces app names, custom labels, and paths with anonymous tokens before saving or sharing the .txt file.</string>
+    <string name="settings_developer_size">Current log size: %1$s</string>
+    <string name="settings_developer_save_btn">Save .txt</string>
+    <string name="settings_developer_share_btn">Share .txt</string>
+    <string name="settings_developer_saved_ok">Log saved successfully</string>
+    <string name="settings_developer_saved_path">Saved to %1$s</string>
+    <string name="settings_developer_saved_err">Could not save diagnostic log</string>
+    <string name="settings_developer_empty">No logs recorded yet</string>
+    <string name="settings_developer_share_chooser">Share BezelTV diagnostic log</string>
+
+    <!-- Footer metadata showing version name; %1$s is replaced with the app version string -->
+    <string name="footer_version_label">Version %1$s</string>
+    <string name="cd_more_options">More options</string>
+</resources>

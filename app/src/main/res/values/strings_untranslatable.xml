@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">BezelTV</string>
+    <string name="brand_studio" translatable="false">velkipo_</string>
+    <string name="url_app_website" translatable="false">https://bezeltv.app/</string>
+    <string name="url_studio_website" translatable="false">https://velkipo.dev/</string>
+    <string name="support_email" translatable="false">hello@velkipo.dev</string>
+    <string name="language_name_en" translatable="false">English</string>
+    <string name="language_name_es_es" translatable="false">Español (España)</string>
+</resources>

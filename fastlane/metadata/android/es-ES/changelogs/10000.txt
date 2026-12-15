@@ -1,0 +1,5 @@
+Primera versión 1.0.0 de BezelTV:
+- Inicio Pure-Dark OLED (Cuadrícula 3-5 columnas o Carrusel) con reordenación con el mando y foco inicial limpio.
+- Bóveda de apps (4-7 columnas / Automático) con filtros configurables y nombres personalizados.
+- CustomArt local: iconos 16:9 (WebP/PNG), fondos con debanding y oscurecimiento, y packs .zip.
+- Entradas físicas de TV, salvapantallas OLED, Modo desarrollador (.txt) e idioma en caliente (en/es-ES).

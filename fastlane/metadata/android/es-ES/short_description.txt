@@ -1,0 +1,1 @@
+Launcher OLED minimalista para Android TV, 100 % offline y sin permisos.

@@ -1,0 +1,1 @@
+Minimalist Pure-Dark OLED launcher for Android TV with zero permissions.

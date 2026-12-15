@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Superficies Dark / Pure OLED (tema principal TV) -->
+    <color name="bz_bg_oled">#000000</color>
+    <color name="bz_surface_theme">#0E0F12</color>
+    <color name="bz_surface_matte_carbon">#222222</color>
+    <color name="bz_chassis_graphite">#3A3A3A</color>
+    <color name="bz_chassis_outline">#525252</color>
+    <color name="bz_stand_neck">#3E3E3E</color>
+    <color name="bz_stand_base">#484848</color>
+
+    <!-- Tipografía / Tinta Dark -->
+    <color name="bz_text_primary">#E0E0E0</color>
+    <color name="bz_text_secondary">#9E9E9E</color>
+
+    <!-- Superficies y Tinta Light (versiones positivas) -->
+    <color name="bz_light_surface">#FFFFFF</color>
+    <color name="bz_light_ink">#181818</color>
+    <color name="bz_light_led">#D91E18</color>
+
+    <!-- Acento Corporativo / Standby LED (solo marca/icono/banner) -->
+    <color name="bz_led_core">#FF2A2A</color>
+    <color name="bz_led_halo">#E51C23</color>
+
+    <!-- Paleta UI del Launcher — Pure-Dark OLED + Muted Crimson -->
+    <color name="bz_ui_bg_oled">#000000</color>
+    <color name="bz_ui_bg_theme">#0E0F12</color>
+    <color name="bz_ui_surface_card">#161920</color>
+    <color name="bz_ui_surface_elevated">#1E222B</color>
+    <color name="bz_ui_border_subtle">#262B36</color>
+    <color name="bz_ui_text_primary">#E0E0E0</color>
+    <color name="bz_ui_text_secondary">#8F96A3</color>
+    <color name="bz_ui_text_muted">#5F6673</color>
+    <color name="bz_ui_accent">#D17777</color>
+    <color name="bz_ui_on_accent">#140909</color>
+    <color name="bz_ui_accent_focus_ring">#D17777</color>
+    <color name="bz_ui_accent_container">#27181A</color>
+    <color name="bz_ui_on_accent_container">#EED6D6</color>
+    <color name="bz_ui_accent_muted">#874E51</color>
+    <color name="bz_ui_status_ok">#6EBF9B</color>
+    <color name="bz_ui_status_warn">#D6A656</color>
+    <color name="bz_ui_status_error">#D46A6A</color>
+</resources>

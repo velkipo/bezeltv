@@ -103,7 +103,10 @@ Para mantener **BezelTV** estrictamente con **0 permisos**, las opciones de acce
 
 ## Traducciones y Contribuciones
 
-- BezelTV utiliza `res/values/strings.xml` (`en`) como idioma base e incluye español de España (`res/values-es-rES/strings.xml`), preparado para traducciones comunitarias en **Hosted Weblate** (`generateLocaleConfig = true`).
+[![Estado de la traducción](https://hosted.weblate.org/widget/bezeltv/app/svg-badge.svg)](https://hosted.weblate.org/engage/bezeltv/)
+
+- BezelTV utiliza `res/values/strings.xml` (`en`) como idioma base e incluye español de España (`res/values-es-rES/strings.xml`) (`generateLocaleConfig = true`).
+- **Traduce en Hosted Weblate:** [hosted.weblate.org/projects/bezeltv](https://hosted.weblate.org/projects/bezeltv/) ([componente App](https://hosted.weblate.org/projects/bezeltv/app/))
 - **Norma de traducción:** Al traducir, mantén una redacción neutra e inclusiva sin asumir el género de quien usa la aplicación.
 - **Reportes y sugerencias:** Comparte incidencias, mejoras o registros de diagnóstico (con **Modo privacidad** si lo prefieres) en [bezeltv.app/report](https://bezeltv.app/report) o mediante Issues en GitHub.
 

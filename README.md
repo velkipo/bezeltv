@@ -103,7 +103,10 @@ To keep **BezelTV** strictly at **0 permissions**, optional accessibility featur
 
 ## Translations & Contributions
 
-- BezelTV uses `res/values/strings.xml` (`en`) as its base language and ships with `es-ES` (`res/values-es-rES/strings.xml`), ready for community translations on **Hosted Weblate** (`generateLocaleConfig = true`).
+[![Translation status](https://hosted.weblate.org/widget/bezeltv/app/svg-badge.svg)](https://hosted.weblate.org/engage/bezeltv/)
+
+- BezelTV uses `res/values/strings.xml` (`en`) as its base language and ships with `es-ES` (`res/values-es-rES/strings.xml`) (`generateLocaleConfig = true`).
+- **Translate on Hosted Weblate:** [hosted.weblate.org/projects/bezeltv](https://hosted.weblate.org/projects/bezeltv/) ([App component](https://hosted.weblate.org/projects/bezeltv/app/))
 - **Translation guideline:** *When translating, please keep wording gender-neutral and inclusive without assuming the user's gender.*
 - **Feedback & Bug Reports:** Share issues, suggestions, or diagnostic logs (enable **Privacy Mode** if desired) at [bezeltv.app/report](https://bezeltv.app/report) or via GitHub Issues.
 

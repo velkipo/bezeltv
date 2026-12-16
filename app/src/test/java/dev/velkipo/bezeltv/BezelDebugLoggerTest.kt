@@ -46,7 +46,7 @@ class BezelDebugLoggerTest {
     @Test
     fun anonymizerScrubsThirdPartyPackagesLabelsPathsAndNetworkIdsConsistently() {
         val sample = buildString {
-            appendLine("Device: Amazon AFTMA2857F | IP=192.168.1.44 MAC=AA:BB:CC:DD:EE:FF email=user@example.com")
+            appendLine("Device: Amazon AFTMA2857F | IP=192.0.2.1 MAC=AA:BB:CC:DD:EE:FF email=user@example.com")
             appendLine("Opened explicit com.netflix.ninja/com.netflix.ninja.MainActivity label=Netflix Salon")
             appendLine("Failed app com.netflix.ninja at /storage/emulated/0/Download/my_icon.png")
             appendLine("System window com.amazon.tv.launcher -> dev.velkipo.bezeltv")
@@ -56,7 +56,7 @@ class BezelDebugLoggerTest {
         val result = LogAnonymizer.anonymize(sample, saltBytes = salt)
 
         assertTrue(result.contains("[PRIVACY MODE:"))
-        assertFalse(result.contains("192.168.1.44"))
+        assertFalse(result.contains("192.0.2.1"))
         assertFalse(result.contains("AA:BB:CC:DD:EE:FF"))
         assertFalse(result.contains("user@example.com"))
         assertFalse(result.contains("com.netflix.ninja"))

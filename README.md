@@ -123,6 +123,7 @@ To keep **BezelTV** strictly at **0 permissions**, optional accessibility featur
   ```text
   94:46:5B:7D:90:CA:E1:D4:5B:BB:FF:F8:59:0C:56:E6:BF:BE:73:5E:87:CB:EA:EA:A8:A5:5C:6C:6F:21:B0:8C
   ```
+- **Verify Release Downloads:** Each GitHub Release includes a matching `.apk.sha256` checksum file (`sha256sum -c bezeltv-*.apk.sha256`).
 
 ---
 

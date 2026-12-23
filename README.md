@@ -4,7 +4,7 @@
 
 # BezelTV
 
-[English](README.md) · [Español](README.es.md)
+[English](README.md) · [Español](README.es-ES.md)
 
 **BezelTV** (`dev.velkipo.bezeltv`) is a lightweight, Pure-Dark OLED minimalist launcher built **100% from scratch** in Kotlin and Jetpack Compose for TV + Material 3 Expressive UI for **Android TV, Google TV, and Android-based Fire TV (Fire OS)** (`minSdk = 24`, `targetSdk = 35`).
 
@@ -127,6 +127,13 @@ To keep **BezelTV** strictly at **0 permissions**, optional accessibility featur
 
 ---
 
+## Open Android & Voluntary EU Standards
+
+- **Keep Android Open:** We support [Keep Android Open](https://keepandroidopen.org/) — users should keep the freedom to install open-source software directly on devices they own without mandatory developer gatekeeping.
+- **European standards (voluntary FOSS alignment):** Even where exempt as non-commercial free and open-source software, `velkipo_` voluntarily aligns BezelTV with **EU Cyber Resilience Act (CRA)** security practices, **UNE-EN 301 549 / EAA** accessibility standards, and open distribution principles (**DMA** + **F-Droid** Reproducible Builds).
+
+---
+
 ## Links
 
-- [Official Website](https://bezeltv.app/) · [Gallery](https://bezeltv.app/gallery) · [Helper](https://bezeltv.app/helper) · [Privacy](https://bezeltv.app/privacy) · [Report](https://bezeltv.app/report) · [License](https://bezeltv.app/license)
+- [Official Website](https://bezeltv.app/) · [Gallery](https://bezeltv.app/gallery) · [Helper](https://bezeltv.app/helper) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Report](https://bezeltv.app/report) · [License](https://bezeltv.app/license)

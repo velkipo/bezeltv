@@ -1,0 +1,24 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Added
+- `PRIVACY.md`, `CHANGELOG.md`, and GitHub issue templates (`.github/ISSUE_TEMPLATE/`).
+- Keep Android Open notice and voluntary EU standards summary (`CRA`, `UNE-EN 301 549` / `EAA`, `DMA` + F-Droid) in `README.md` / `README.es-ES.md`.
+
+### Changed
+- Standardized Spanish README filename from `README.es.md` to `README.es-ES.md` with English precedence notice.
+
+## [1.0.0] - 2026-12-16 (RC)
+
+### Added
+- Initial public Release Candidate of **BezelTV** (`versionCode = 10000`).
+- Pure-Dark OLED minimalist TV launcher built in Kotlin + Jetpack Compose for TV + Material 3 Expressive UI.
+- Zero-permission `AndroidManifest.xml` (no `INTERNET` permission, 100% offline).
+- Grid / Carousel Home layout (`16:9`), minimalist Top Bar, App Vault, physical TV Inputs (`TvInputManager` / `TvView`), local `CustomArt` & `.zip` packs (`icons/` + `wallpapers/` + `bezeltv-pack.json`), OLED burn-in-safe screensaver (`DreamService`), English (`en`) and Spanish (`es-ES`) hot language switching, and opt-in Developer Mode (`.txt`) with Privacy Mode.
+- Passive `SHA-256` verified integration with optional **BezelTV Helper**.

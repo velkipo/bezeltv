@@ -1,0 +1,1 @@
+- Marcada android.software.leanback como obligatoria en AndroidManifest.xml para el canal Android TV de Google Play.

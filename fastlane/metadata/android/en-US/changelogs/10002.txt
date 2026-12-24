@@ -1,0 +1,1 @@
+- Marked android.software.leanback as required in AndroidManifest.xml for Google Play Android TV distribution.

@@ -7,12 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-24 (RC)
+
 ### Added
 - `PRIVACY.md`, `CHANGELOG.md`, and GitHub issue templates (`.github/ISSUE_TEMPLATE/`).
 - Keep Android Open notice and voluntary EU standards summary (`CRA`, `UNE-EN 301 549` / `EAA`, `DMA` + F-Droid) in `README.md` / `README.es-ES.md`.
 
 ### Changed
+- Updated `compileSdk` and `targetSdk` to API 36 (Android 16) with AGP `8.9.1` and Gradle `8.11.1` to meet Google Play requirements (`versionCode = 10001`).
 - Standardized Spanish README filename from `README.es.md` to `README.es-ES.md` with English precedence notice.
+
+### Removed
+- Removed deprecated `Configuration.TOUCHSCREEN_STYLUS` reference from `BezelDebugLogger` and unit tests.
 
 ## [1.0.0] - 2026-12-16 (RC)
 

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-24 (RC)
+
+### Changed
+- Set `android.software.leanback` to `android:required="true"` in `AndroidManifest.xml` to satisfy Google Play's Android TV distribution track requirement (`versionCode = 10002`).
+
 ## [1.0.1] - 2026-12-24 (RC)
 
 ### Added

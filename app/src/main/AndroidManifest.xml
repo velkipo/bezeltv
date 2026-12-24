@@ -18,6 +18,7 @@
     <queries>
         <package android:name="dev.velkipo.bezeltv.helper" />
         <package android:name="dev.velkipo.bezeltv.helper.debug" />
+        <package android:name="dev.velkipo.bezeltv.helper.screenshots" />
         <package android:name="com.amazon.tv.livetv" />
         <package android:name="com.vewd.core.tvapp" />
         <package android:name="com.google.android.tv" />

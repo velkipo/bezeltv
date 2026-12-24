@@ -25,10 +25,18 @@ class InstalledAppsRepository(context: Context) {
         val leanbackApps = leanbackResolved.mapNotNull { info -> toInstalledApp(info, isLeanback = true) }
         val standardApps = standardResolved.mapNotNull { info -> toInstalledApp(info, isLeanback = false) }
 
+        val extraExcluded = if (BuildConfig.BUILD_TYPE == "screenshots") {
+            SCREENSHOTS_EXTRA_EXCLUDED_PACKAGES
+        } else {
+            emptySet()
+        }
         mergeAndSortApps(
             leanbackApps = leanbackApps,
             standardApps = standardApps,
-            excludedPackage = BuildConfig.APPLICATION_ID
+            excludedPackage = BuildConfig.APPLICATION_ID,
+            excludedPackages = setOf(BuildConfig.APPLICATION_ID) +
+                PERMANENTLY_EXCLUDED_PACKAGES +
+                extraExcluded
         )
     }
 
@@ -59,7 +67,13 @@ class InstalledAppsRepository(context: Context) {
     companion object {
         val PERMANENTLY_EXCLUDED_PACKAGES: Set<String> = setOf(
             "dev.velkipo.bezeltv.helper",
-            "dev.velkipo.bezeltv.helper.debug"
+            "dev.velkipo.bezeltv.helper.debug",
+            "dev.velkipo.bezeltv.helper.screenshots"
+        )
+
+        private val SCREENSHOTS_EXTRA_EXCLUDED_PACKAGES: Set<String> = setOf(
+            "dev.velkipo.bezeltv",
+            "dev.velkipo.bezeltv.debug"
         )
 
         /**

@@ -23,6 +23,7 @@ object HelperBridgeClient {
 
     const val HELPER_PACKAGE = "dev.velkipo.bezeltv.helper"
     const val HELPER_DEBUG_PACKAGE = "dev.velkipo.bezeltv.helper.debug"
+    const val HELPER_SCREENSHOTS_PACKAGE = "dev.velkipo.bezeltv.helper.screenshots"
 
     /** Public SHA-256 certificate digest of official BezelTV Helper release builds. */
     const val HELPER_RELEASE_SHA256 =
@@ -89,10 +90,16 @@ object HelperBridgeClient {
     )
 
     fun resolveVerifiedHelperInfo(context: Context): VerifiedHelperPackage? {
-        if (BuildConfig.DEBUG) {
-            resolveTrustedPackageInfo(context, HELPER_DEBUG_PACKAGE, allowDebug = true)?.let { return it }
+        return when (BuildConfig.BUILD_TYPE) {
+            "screenshots" -> resolveTrustedPackageInfo(
+                context,
+                HELPER_SCREENSHOTS_PACKAGE,
+                allowDebug = true
+            )
+            "debug" -> resolveTrustedPackageInfo(context, HELPER_DEBUG_PACKAGE, allowDebug = true)
+                ?: resolveTrustedPackageInfo(context, HELPER_PACKAGE, allowDebug = false)
+            else -> resolveTrustedPackageInfo(context, HELPER_PACKAGE, allowDebug = false)
         }
-        return resolveTrustedPackageInfo(context, HELPER_PACKAGE, allowDebug = false)
     }
 
     fun resolveVerifiedHelperPackage(context: Context): String? =

@@ -1,0 +1,3 @@
+- Updated compileSdk and targetSdk to Android 16 (API 36) for Google Play compatibility.
+- Added PRIVACY.md, CHANGELOG.md, Keep Android Open notice, and GitHub issue templates.
+- Standardized Spanish README filename (README.es-ES.md) with English precedence note.

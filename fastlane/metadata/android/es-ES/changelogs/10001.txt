@@ -1,0 +1,3 @@
+- Actualizados compileSdk y targetSdk a Android 16 (API 36) para compatibilidad con Google Play.
+- Añadidos PRIVACY.md, CHANGELOG.md, aviso de Keep Android Open y plantillas de incidencias.
+- Estandarizado README.es-ES.md con nota de prevalencia del inglés.

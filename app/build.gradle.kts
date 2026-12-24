@@ -20,8 +20,8 @@ val hasReleaseSigning =
             !keystoreProperties.getProperty(key).isNullOrBlank()
         }
 
-val baseVersionCode = 10001
-val baseVersionName = "1.0.1"
+val baseVersionCode = 10002
+val baseVersionName = "1.0.2"
 val screenshotsVersionName =
     (project.findProperty("screenshotsVersionName") as String?)?.trim()?.takeIf { it.isNotEmpty() }
 val screenshotsVersionCode =

@@ -178,7 +178,6 @@ object BezelDebugLogger {
         val touchscreenStr = when (cfg.touchscreen) {
             Configuration.TOUCHSCREEN_NOTOUCH -> "NOTOUCH"
             Configuration.TOUCHSCREEN_FINGER -> "FINGER"
-            Configuration.TOUCHSCREEN_STYLUS -> "STYLUS"
             Configuration.TOUCHSCREEN_UNDEFINED -> "UNDEFINED"
             else -> cfg.touchscreen.toString()
         }

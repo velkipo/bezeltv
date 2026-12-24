@@ -58,6 +58,5 @@ class BezelColorsTest {
         assertFalse(isHardwareTouchscreen(Configuration.TOUCHSCREEN_NOTOUCH))
         assertFalse(isHardwareTouchscreen(Configuration.TOUCHSCREEN_UNDEFINED))
         assertTrue(isHardwareTouchscreen(Configuration.TOUCHSCREEN_FINGER))
-        assertTrue(isHardwareTouchscreen(Configuration.TOUCHSCREEN_STYLUS))
     }
 }
